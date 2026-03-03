@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Prince Barika 👋 (@prince-core-dev)
 
-<!--
-**prince-core-dev/prince-core-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🇳🇬 Systems Engineer | Modern C++ & Python Developer 
+I build high-performance software with a focus on clean logic and memory safety. Currently mastering **C++23** and expanding into **Python automation**.
 
-Here are some ideas to get you started:
+- 🔭 **Current Focus:** Memory management using Smart Pointers and Modern C++23 standards.
+- 🌱 **Learning:** Python (Crash Course) and SQL Database Architectures.
+- ⚡ **Tech Stack:** C++23, Python, Git/GitHub, Linux.
+- 📫 **Contact:** [prince.devcore@gmail.com](mailto:prince.devcore@gmail.com)
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun Fact:** I'm turning 17 on March 5th! 🎂
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Featured C++23 Technical Skills
+- **Modern I/O:** Specialized in `std::print` and `std::println`.
+- **Memory Safety:** Implementation of `std::unique_ptr` and `std::shared_ptr`.
+- **OOP Excellence:** Deep understanding of Operator Overloading and Copy Semantics.
+
+---
+*“Writing code that the compiler loves and humans can read.”*
